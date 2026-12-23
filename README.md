@@ -254,7 +254,7 @@ Predictive pest management platform using **5 years** of historical agricultural
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center"><a href="https://github.com/Sagarverse/Smart_Portfolio">🌐 Smart Portfolio</a></h3>
+<h3 align="center"><a href="https://github.com/Sagarverse/Smart-Portfolio">🌐 Smart Portfolio</a></h3>
 <p align="center">
 <a href="https://smart-portfolio-blush.vercel.app/"><img src="https://img.shields.io/badge/🔗_Live_App-Visit_↗-A855F7?style=flat-square"/></a>
 </p>
