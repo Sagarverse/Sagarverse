@@ -9,14 +9,14 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=2500&pause=800&color=A855F7&center=true&vCenter=true&repeat=true&width=800&height=35&lines=NASA+Space+Apps+Global+Nominee+%7C+57%2C000%2B+participants+%7C+150%2B+countries;4%C3%97+Hackathon+Champion+%7C+15%2B+Production+Apps+%7C+25%2B+Repositories;Customer+Success+Apprentice+%40+Commvault+%7C+Azure+DP-900+Certified;B.Tech+CSE+(Data+Science)+%40+Dayananda+Sagar+University+%7C+CGPA+8.67)](https://github.com/Sagarverse)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=14&duration=2500&pause=800&color=A855F7&center=true&vCenter=true&repeat=true&width=800&height=35&lines=NASA+Space+Apps+Global+Nominee+%7C+57%2C000%2B+participants+%7C+150%2B+countries;4%C3%97+Hackathon+Champion+%7C+15%2B+Production+Apps+%7C+25%2B+Repositories;Customer+Success+Apprentice+%40+Commvault+%7C+Azure+DP-900+Certified;B.Tech+CSE+(Data+Science)+%40+Dayananda+Sagar+University+%7C+CGPA+8.87)](https://github.com/Sagarverse)
 
 <br/>
 
 <!-- SOCIAL BADGES -->
 <a href="https://linkedin.com/in/sagarverse"><img src="https://img.shields.io/badge/LinkedIn-sagarverse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
 <a href="https://smart-portfolio-blush.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_↗-A855F7?style=for-the-badge&logo=vercel&logoColor=white"/></a>&nbsp;
-<a href="mailto:sagisagar1974@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
+<a href="mailto:sagarmohan.pro@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
 <a href="https://github.com/Sagarverse"><img src="https://img.shields.io/badge/GitHub-Sagarverse-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
@@ -370,7 +370,7 @@ Cross-device workspace — file sharing at **boundless speeds**, clipboard sync,
 
 <a href="https://linkedin.com/in/sagarverse"><img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;&nbsp;
 <a href="https://smart-portfolio-blush.vercel.app/"><img src="https://img.shields.io/badge/View_My_Work-Portfolio-A855F7?style=for-the-badge&logo=vercel&logoColor=white"/></a>&nbsp;&nbsp;
-<a href="mailto:sagisagar1974@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:sagarmohan.pro@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
 
